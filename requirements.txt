@@ -1,0 +1,6 @@
+pennylane==0.42.1
+jax==0.7.0
+jaxlib==0.7.0
+optax>=0.2.2
+numpy>=1.26
+scikit-learn>=1.4
